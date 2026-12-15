@@ -1,376 +1,182 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Win a Free Stanley Quencher! | US Giveaway</title>
-    <!-- Tailwind CSS -->
+    <title>Claim Your $750 Apple Pay Gift Card</title>
+    <!-- Tailwind CSS for rapid styling -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Font Awesome for Icons -->
+    <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
     <style>
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #f8fafc;
+            background-color: #f5f5f7;
         }
-        @keyframes pulse-ring {
-            0% { transform: scale(0.98); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
-            70% { transform: scale(1.02); box-shadow: 0 0 0 14px rgba(16, 185, 129, 0); }
-            100% { transform: scale(0.98); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+        .apple-gradient {
+            background: linear-gradient(135deg, #000000 0%, #1d1d1f 100%);
         }
-        .btn-pulse {
-            animation: pulse-ring 2s infinite;
+        .card-shadow {
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
         }
-        @keyframes float {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-8px); }
+        .pulse-btn {
+            animation: pulse 2s infinite;
         }
-        .tumbler-float {
-            animation: float 4s ease-in-out infinite;
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(0, 113, 227, 0.7); }
+            70% { transform: scale(1.03); box-shadow: 0 0 0 15px rgba(0, 113, 227, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(0, 113, 227, 0); }
         }
-        .color-swatch.active {
-            ring-width: 3px;
-            ring-offset-width: 2px;
-            transform: scale(1.1);
-        }
+        .step-hidden { display: none; }
     </style>
 </head>
-<body class="text-slate-800 antialiased selection:bg-emerald-100 selection:text-emerald-900">
+<body class="text-gray-900 antialiased">
 
     <!-- Top Urgency Banner -->
-    <div class="bg-slate-900 text-white text-xs sm:text-sm py-2.5 px-4 text-center font-medium flex items-center justify-center gap-2">
-        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-        <span>🇺🇸 <strong>US Exclusive:</strong> Limited daily spots remaining! Offer ends in <span id="countdown" class="font-mono font-bold text-emerald-400">09:59</span></span>
+    <div class="bg-red-600 text-white text-center py-2 px-4 text-sm font-semibold">
+        <i class="fa-solid fa-clock mr-1"></i> Limited Time AU Promotion: Offer expires soon!
     </div>
 
-    <!-- Main Container -->
-    <main class="max-w-lg mx-auto px-4 pt-6 pb-16">
-        
-        <!-- Header / Brand Trust -->
-        <header class="flex items-center justify-between mb-6">
-            <div class="flex items-center gap-2">
-                <div class="w-8 h-8 rounded-lg bg-emerald-600 text-white flex items-center justify-center font-bold text-lg shadow-sm">
-                    <i class="fa-solid fa-gift"></i>
-                </div>
-                <span class="font-extrabold text-slate-900 tracking-tight text-lg">Rewards<span class="text-emerald-600">USA</span></span>
+    <!-- Hero Section -->
+    <header class="apple-gradient text-white py-12 px-4 text-center">
+        <div class="max-w-3xl mx-auto">
+            <span class="inline-block bg-blue-600 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
+                <i class="fa-brands fa-apple mr-1"></i> Apple Pay Exclusive
+            </span>
+            <h1 class="text-3xl md:text-5xl font-extrabold leading-tight mb-4">
+                Win a <span class="text-blue-400">$750 Apple Pay</span> Gift Card!
+            </h1>
+            <p class="text-lg text-gray-300 mb-6">
+                Australian residents only. Complete a quick survey and at least 1 deal to enter the draw.
+            </p>
+            <div class="flex justify-center items-center space-x-6 text-sm text-gray-400">
+                <span><i class="fa-solid fa-check-circle text-green-400 mr-1"></i> 100% Free to Enter</span>
+                <span><i class="fa-solid fa-bolt text-yellow-400 mr-1"></i> Instant Qualification</span>
             </div>
-            <div class="flex items-center gap-1.5 bg-emerald-50 border border-emerald-200 text-emerald-700 px-3 py-1 rounded-full text-xs font-semibold">
-                <i class="fa-brands fa-android text-sm"></i>
-                <span>Android Verified</span>
-            </div>
-        </header>
+        </div>
+    </header>
 
-        <!-- Hero Card -->
-        <section class="bg-white rounded-3xl shadow-xl shadow-slate-200/60 border border-slate-100 overflow-hidden mb-6">
-            <!-- Hero Top Gradient Area -->
-            <div class="bg-gradient-to-br from-rose-50 via-teal-50 to-emerald-50 pt-8 pb-6 px-6 text-center relative">
-                <span class="inline-block bg-white/90 backdrop-blur-sm text-slate-800 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm mb-3 border border-slate-200/60">
-                    ✨ 40 oz Quencher H2.0 FlowState™
-                </span>
-                
-                <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight mb-2">
-                    Win a Free <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-teal-600">Stanley Cup!</span>
-                </h1>
-                <p class="text-slate-600 text-sm sm:text-base max-w-sm mx-auto mb-6">
-                    Stay refreshed wherever you go. Complete a quick registration & verification to check your eligibility today!
-                </p>
-
-                <!-- Dynamic SVG Stanley Tumbler Showcase -->
-                <div class="relative w-48 h-64 mx-auto my-2 flex items-center justify-center tumbler-float">
-                    <!-- Soft Glow Behind Cup -->
-                    <div id="cup-glow" class="absolute inset-4 rounded-full bg-rose-300/40 blur-2xl transition-colors duration-500"></div>
-                    
-                    <!-- Custom Detailed SVG Illustration of Stanley Quencher -->
-                    <svg viewBox="0 0 200 280" class="w-full h-full drop-shadow-xl relative z-10" xmlns="http://www.w3.org/2000/svg">
-                        <!-- Straw -->
-                        <path d="M96 10 L104 10 L104 55 L96 55 Z" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
-                        <path d="M96 10 Q100 7 104 10" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
-                        
-                        <!-- Lid -->
-                        <rect x="56" y="48" width="88" height="14" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-                        <rect x="62" y="43" width="76" height="6" rx="3" fill="#e2e8f0"/>
-                        <!-- Lid Spinner -->
-                        <rect x="85" y="41" width="30" height="5" rx="2.5" fill="#cbd5e1"/>
-
-                        <!-- Comfort Grip Handle -->
-                        <path d="M142 82 L166 82 C176 82 180 90 180 102 L180 158 C180 170 176 178 166 178 L138 178" 
-                              fill="none" id="cup-handle" stroke="#f43f5e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" class="transition-colors duration-300"/>
-                        <!-- Handle Inner Grip Accent -->
-                        <path d="M144 82 L164 82 C172 82 175 89 175 102 L175 158 C175 171 172 178 164 178 L140 178" 
-                              fill="none" stroke="#f8fafc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
-
-                        <!-- Upper Wide Body -->
-                        <path d="M58 62 L142 62 L138 172 L62 172 Z" id="cup-body-top" fill="#f43f5e" class="transition-colors duration-300"/>
-                        
-                        <!-- Stainless Steel Rim -->
-                        <rect x="57" y="62" width="86" height="6" fill="#e2e8f0"/>
-
-                        <!-- Tapered Lower Body (Cupholder Friendly) -->
-                        <path d="M62 172 L138 172 L131 255 C131 261 126 265 120 265 L80 265 C74 265 69 261 69 255 Z" id="cup-body-bottom" fill="#e11d48" class="transition-colors duration-300"/>
-
-                        <!-- Stainless Steel Base Ring -->
-                        <path d="M69 252 L131 252 L130 258 C130 262 126 265 120 265 L80 265 C74 265 70 262 70 258 Z" fill="#cbd5e1"/>
-
-                        <!-- Subtle Highlight Reflection -->
-                        <path d="M68 72 L76 72 L74 168 L67 168 Z" fill="#ffffff" opacity="0.25"/>
-                        <path d="M67 175 L74 175 L78 250 L72 250 Z" fill="#ffffff" opacity="0.2"/>
-
-                        <!-- Minimalist Brand Emblem -->
-                        <g transform="translate(100, 118)" opacity="0.85">
-                            <circle cx="0" cy="0" r="13" fill="none" stroke="#ffffff" stroke-width="1.5"/>
-                            <path d="M-6 3 L-2 -4 L2 1 L5 -3 L8 3 Z" fill="#ffffff"/>
-                        </g>
-                    </svg>
-                </div>
-
-                <!-- Interactive Color Picker -->
-                <div class="mt-4">
-                    <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2.5">
-                        Step 1: Select Your Preferred Color — <span id="selected-color-name" class="text-slate-900 font-bold">Rose Quartz</span>
-                    </p>
-                    <div class="flex items-center justify-center gap-3">
-                        <button type="button" onclick="selectColor('Rose Quartz', '#f43f5e', '#e11d48', 'rgba(244, 63, 94, 0.35)', this)" 
-                                class="color-swatch active w-9 h-9 rounded-full bg-rose-500 border-2 border-white shadow-md ring-rose-500 transition-all cursor-pointer" aria-label="Rose Quartz"></button>
-                        
-                        <button type="button" onclick="selectColor('Eucalyptus Sage', '#10b981', '#059669', 'rgba(16, 185, 129, 0.35)', this)" 
-                                class="color-swatch w-9 h-9 rounded-full bg-emerald-500 border-2 border-white shadow-md ring-emerald-500 transition-all cursor-pointer" aria-label="Eucalyptus Sage"></button>
-                        
-                        <button type="button" onclick="selectColor('Pool Blue', '#0ea5e9', '#0284c7', 'rgba(14, 165, 233, 0.35)', this)" 
-                                class="color-swatch w-9 h-9 rounded-full bg-sky-500 border-2 border-white shadow-md ring-sky-500 transition-all cursor-pointer" aria-label="Pool Blue"></button>
-                        
-                        <button type="button" onclick="selectColor('Cream Sand', '#d6c7b2', '#bca98e', 'rgba(214, 199, 178, 0.45)', this)" 
-                                class="color-swatch w-9 h-9 rounded-full bg-[#d6c7b2] border-2 border-white shadow-md ring-amber-600 transition-all cursor-pointer" aria-label="Cream Sand"></button>
-                        
-                        <button type="button" onclick="selectColor('Matte Charcoal', '#334155', '#1e293b', 'rgba(51, 65, 85, 0.35)', this)" 
-                                class="color-swatch w-9 h-9 rounded-full bg-slate-700 border-2 border-white shadow-md ring-slate-700 transition-all cursor-pointer" aria-label="Matte Charcoal"></button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Interactive Quick Eligibility & CTA Box -->
-            <div class="p-6 sm:p-8 bg-white">
-                <!-- Quick Verification Checklist -->
-                <div class="bg-slate-50 rounded-2xl p-4 mb-6 border border-slate-200/80 space-y-3">
-                    <div class="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-slate-400">
-                        <span>Quick Eligibility Check</span>
-                        <span class="text-emerald-600 flex items-center gap-1"><i class="fa-solid fa-circle-check"></i> Ready</span>
-                    </div>
-                    
-                    <label class="flex items-center gap-3 cursor-pointer select-none">
-                        <input type="checkbox" id="check-us" checked class="w-5 h-5 rounded text-emerald-600 focus:ring-emerald-500 border-slate-300">
-                        <span class="text-sm font-medium text-slate-700">I currently reside in the <strong>United States (US)</strong> 🇺🇸</span>
-                    </label>
-                    
-                    <label class="flex items-center gap-3 cursor-pointer select-none">
-                        <input type="checkbox" id="check-device" checked class="w-5 h-5 rounded text-emerald-600 focus:ring-emerald-500 border-slate-300">
-                        <span class="text-sm font-medium text-slate-700">I am registering on an <strong>Android</strong> device</span>
-                    </label>
-                </div>
-
-                <!-- Primary Pulsing CTA Button -->
-                <a href="https://singingfiles.com/show.php?l=0&u=2331790&id=75963" 
-                   target="_blank" 
-                   rel="noopener noreferrer"
-                   id="cta-button"
-                   class="btn-pulse block w-full bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white text-center font-extrabold text-lg sm:text-xl py-4 px-6 rounded-2xl shadow-lg shadow-emerald-600/30 transition-all transform active:scale-[0.98]">
-                    <span class="flex items-center justify-center gap-2">
-                        <span>Check Your Chance Now</span>
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </span>
-                    <span class="block text-xs font-medium text-emerald-100 mt-0.5">
-                        Claim Free Stanley Cup (<span id="btn-color-label">Rose Quartz</span>)
-                    </span>
-                </a>
-
-                <!-- Trust Badges -->
-                <div class="mt-4 flex items-center justify-center gap-4 text-xs text-slate-500 font-medium">
-                    <span class="flex items-center gap-1"><i class="fa-solid fa-shield-halved text-emerald-600"></i> Free Entry</span>
-                    <span>•</span>
-                    <span class="flex items-center gap-1"><i class="fa-solid fa-bolt text-amber-500"></i> Takes 60 Seconds</span>
-                    <span>•</span>
-                    <span class="flex items-center gap-1"><i class="fa-solid fa-lock text-slate-400"></i> Verified Link</span>
-                </div>
-            </div>
-        </section>
-
-        <!-- How It Works: 3 Clear Steps -->
-        <section class="bg-white rounded-3xl p-6 shadow-md shadow-slate-200/50 border border-slate-100 mb-6">
-            <h2 class="text-lg font-extrabold text-slate-900 mb-4 text-center">How to Claim Your Reward</h2>
+    <!-- Main Content / Interactive Quiz -->
+    <main class="max-w-3xl mx-auto px-4 -mt-8 pb-16">
+        <div class="bg-white rounded-2xl card-shadow overflow-hidden border border-gray-100">
             
-            <div class="space-y-4">
-                <!-- Step 1 -->
-                <div class="flex items-start gap-4 p-3 rounded-2xl bg-slate-50/80 border border-slate-100">
-                    <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 font-extrabold flex items-center justify-center shrink-0">1</div>
-                    <div>
-                        <h3 class="font-bold text-slate-900 text-sm">Choose Your Color</h3>
-                        <p class="text-xs text-slate-600 mt-0.5">Pick your favorite 40 oz Quencher finish above and tap the button to proceed.</p>
-                    </div>
-                </div>
-
-                <!-- Step 2 -->
-                <div class="flex items-start gap-4 p-3 rounded-2xl bg-slate-50/80 border border-slate-100">
-                    <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 font-extrabold flex items-center justify-center shrink-0">2</div>
-                    <div>
-                        <h3 class="font-bold text-slate-900 text-sm">Enter Your Zip & Email</h3>
-                        <p class="text-xs text-slate-600 mt-0.5">Verify your US shipping area and complete the quick registration survey.</p>
-                    </div>
-                </div>
-
-                <!-- Step 3 -->
-                <div class="flex items-start gap-4 p-3 rounded-2xl bg-slate-50/80 border border-slate-100">
-                    <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 font-extrabold flex items-center justify-center shrink-0">3</div>
-                    <div>
-                        <h3 class="font-bold text-slate-900 text-sm">Claim Your Reward</h3>
-                        <p class="text-xs text-slate-600 mt-0.5">Complete verification to lock in your chance for a free Stanley Cup!</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Social Proof / Recent Activity -->
-        <section class="bg-white rounded-3xl p-6 shadow-md shadow-slate-200/50 border border-slate-100 mb-8">
-            <div class="flex items-center justify-between mb-4">
-                <h2 class="text-sm font-extrabold uppercase tracking-wider text-slate-500">Recent US Entries</h2>
-                <span class="text-xs font-semibold text-emerald-600 bg-emerald-50 px-2.5 py-0.5 rounded-full">Live Updates</span>
+            <!-- Progress Bar -->
+            <div class="bg-gray-100 h-2 w-full">
+                <div id="progress-bar" class="bg-blue-600 h-2 transition-all duration-300" style="width: 33%;"></div>
             </div>
 
-            <div class="space-y-3" id="activity-feed">
-                <div class="flex items-center justify-between text-sm pb-3 border-b border-slate-100">
-                    <div class="flex items-center gap-3">
-                        <div class="w-8 h-8 rounded-full bg-rose-100 text-rose-600 font-bold flex items-center justify-center text-xs">JM</div>
-                        <div>
-                            <p class="font-semibold text-slate-800">Jessica M. <span class="text-xs font-normal text-slate-500">• Austin, TX</span></p>
-                            <p class="text-xs text-slate-500">Selected <strong>Rose Quartz</strong></p>
-                        </div>
+            <div class="p-6 md:p-10">
+                
+                <!-- STEP 1: Pre-Quiz -->
+                <div id="step-1" class="text-center">
+                    <p class="text-xs text-gray-500 uppercase tracking-widest mb-2">Question 1 of 2</p>
+                    <h2 class="text-2xl font-bold mb-6">Do you use Apple Pay or digital wallets?</h2>
+                    
+                    <div class="space-y-3 max-w-md mx-auto">
+                        <button onclick="nextStep(2)" class="w-full py-4 px-6 bg-gray-50 hover:bg-gray-100 border-2 border-gray-200 rounded-xl font-semibold text-lg flex items-center justify-center transition">
+                            <span class="text-green-600 mr-3 text-xl"><i class="fa-solid fa-thumbs-up"></i></span> Yes, I use Apple Pay
+                        </button>
+                        <button onclick="nextStep(2)" class="w-full py-4 px-6 bg-gray-50 hover:bg-gray-100 border-2 border-gray-200 rounded-xl font-semibold text-lg flex items-center justify-center transition">
+                            <span class="text-red-500 mr-3 text-xl"><i class="fa-solid fa-thumbs-down"></i></span> No, but I want a gift card
+                        </button>
                     </div>
-                    <span class="text-xs text-emerald-600 font-semibold">2m ago</span>
+                    <p class="text-xs text-gray-400 mt-6">Your answer helps us match you with the right reward survey.</p>
                 </div>
 
-                <div class="flex items-center justify-between text-sm pb-3 border-b border-slate-100">
-                    <div class="flex items-center gap-3">
-                        <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-600 font-bold flex items-center justify-center text-xs">DK</div>
-                        <div>
-                            <p class="font-semibold text-slate-800">David K. <span class="text-xs font-normal text-slate-500">• Orlando, FL</span></p>
-                            <p class="text-xs text-slate-500">Selected <strong>Eucalyptus Sage</strong></p>
-                        </div>
+                <!-- STEP 2: Confirm AU + Details -->
+                <div id="step-2" class="step-hidden text-center">
+                    <p class="text-xs text-gray-500 uppercase tracking-widest mb-2">Question 2 of 2</p>
+                    <h2 class="text-2xl font-bold mb-6">Are you an Australian resident?</h2>
+                    
+                    <div class="space-y-3 max-w-md mx-auto">
+                        <button onclick="nextStep(3)" class="w-full py-4 px-6 bg-gray-50 hover:bg-gray-100 border-2 border-gray-200 rounded-xl font-semibold text-lg flex items-center justify-center transition">
+                            <span class="mr-3 text-xl">🇦🇺</span> Yes, I live in Australia
+                        </button>
+                        <button onclick="alert('Sorry, this offer is only available to Australian residents.')" class="w-full py-4 px-6 bg-gray-50 hover:bg-gray-100 border-2 border-gray-200 rounded-xl font-semibold text-lg flex items-center justify-center transition text-gray-400">
+                            No, I live outside Australia
+                        </button>
                     </div>
-                    <span class="text-xs text-emerald-600 font-semibold">5m ago</span>
                 </div>
 
-                <div class="flex items-center justify-between text-sm">
-                    <div class="flex items-center gap-3">
-                        <div class="w-8 h-8 rounded-full bg-sky-100 text-sky-600 font-bold flex items-center justify-center text-xs">AL</div>
-                        <div>
-                            <p class="font-semibold text-slate-800">Ashley L. <span class="text-xs font-normal text-slate-500">• Phoenix, AZ</span></p>
-                            <p class="text-xs text-slate-500">Selected <strong>Pool Blue</strong></p>
+                <!-- STEP 3: Final Email/Zip Submit CTA -->
+                <div id="step-3" class="step-hidden">
+                    <div class="text-center mb-8">
+                        <div class="inline-block bg-green-100 text-green-700 font-bold px-4 py-1 rounded-full text-sm mb-3">
+                            <i class="fa-solid fa-check mr-1"></i> You Qualify!
                         </div>
+                        <h2 class="text-2xl md:text-3xl font-extrabold mb-2">Claim Your $750 Apple Pay Entry</h2>
+                        <p class="text-gray-600">Enter your email and postcode to unlock your reward deals and finalize your entry.</p>
                     </div>
-                    <span class="text-xs text-emerald-600 font-semibold">9m ago</span>
+
+                    <!-- Form that redirects to CPA offer -->
+                    <form id="lead-form" onsubmit="handleSubmit(event)" class="max-w-md mx-auto space-y-4">
+                        <div>
+                            <label class="block text-left text-sm font-semibold text-gray-700 mb-1">Email Address</label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-gray-400">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </span>
+                                <input type="email" required placeholder="you@example.com.au" 
+                                    class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-left text-sm font-semibold text-gray-700 mb-1">Australian Postcode</label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-gray-400">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </span>
+                                <input type="text" required pattern="[0-9]{4}" maxlength="4" placeholder="e.g. 2000" 
+                                    class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 px-6 bg-blue-600 hover:bg-blue-700 text-white font-bold text-lg rounded-xl shadow-lg pulse-btn transition">
+                            Continue to Claim Reward <i class="fa-solid fa-arrow-right ml-2"></i>
+                        </button>
+                    </form>
+
+                    <div class="mt-6 flex justify-center items-center space-x-4 text-xs text-gray-400">
+                        <span><i class="fa-solid fa-lock mr-1"></i> 256-Bit SSL Secure</span>
+                        <span>•</span>
+                        <span>No Credit Card Required</span>
+                    </div>
                 </div>
+
             </div>
-        </section>
-
-        <!-- Secondary Bottom CTA -->
-        <div class="text-center mb-8">
-            <a href="https://singingfiles.com/show.php?l=0&u=2331790&id=75963" 
-               target="_blank" 
-               rel="noopener noreferrer"
-               class="inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold py-3.5 px-8 rounded-2xl shadow-md transition-all">
-                <span>Claim Free Stanley Cup</span>
-                <i class="fa-solid fa-up-right-from-square text-xs"></i>
-            </a>
         </div>
 
-        <!-- Eligibility Notice & Footer -->
-        <footer class="text-center text-xs text-slate-500 space-y-2 border-t border-slate-200 pt-6">
-            <div class="inline-flex items-center gap-1.5 bg-amber-50 border border-amber-200 text-amber-800 px-3 py-1.5 rounded-xl font-medium">
-                <i class="fa-solid fa-circle-info text-amber-600"></i>
-                <span>Notice: This promotional offer is valid exclusively for <strong>United States (US)</strong> residents using an <strong>Android</strong> device.</span>
-            </div>
-            <p class="pt-2 leading-relaxed text-slate-400">
-                *Registration and verification required to participate. This independent promotional page is not affiliated with, sponsored, or endorsed by Stanley or PMI Worldwide.
-            </p>
-        </footer>
-
+        <!-- Social Proof / Trust Footer -->
+        <div class="mt-8 text-center text-xs text-gray-500 space-y-2">
+            <p>This site is not affiliated with or endorsed by Apple Inc. Apple Pay is a trademark of Apple Inc.</p>
+            <p>Completing at least 1 deal is required to be eligible for the $750 gift card draw.</p>
+            <p><a href="#" class="underline">Privacy Policy</a> • <a href="#" class="underline">Terms & Conditions</a></p>
+        </div>
     </main>
 
-    <!-- Floating Toast Notification -->
-    <div id="live-toast" class="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:w-80 bg-white/95 backdrop-blur-md border border-slate-200 shadow-xl rounded-2xl p-3.5 flex items-center gap-3 transform translate-y-24 opacity-0 transition-all duration-500 z-50 pointer-events-none">
-        <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
-            <i class="fa-solid fa-trophy"></i>
-        </div>
-        <div class="text-xs">
-            <p class="font-bold text-slate-900" id="toast-title">Sarah T. from Chicago, IL</p>
-            <p class="text-slate-600" id="toast-desc">Just verified eligibility for a 40oz Quencher!</p>
-        </div>
-    </div>
-
     <script>
-        // Interactive Color Picker Logic
-        function selectColor(name, primaryHex, secondaryHex, glowRgba, btnElement) {
-            // Update SVG colors
-            document.getElementById('cup-body-top').setAttribute('fill', primaryHex);
-            document.getElementById('cup-handle').setAttribute('stroke', primaryHex);
-            document.getElementById('cup-body-bottom').setAttribute('fill', secondaryHex);
-            document.getElementById('cup-glow').style.backgroundColor = glowRgba;
+        // Your CPA Tracking Link
+        const TRACKING_URL = "https://singingfiles.com/show.php?l=0&u=2331790&id=76135";
 
-            // Update labels
-            document.getElementById('selected-color-name').textContent = name;
-            document.getElementById('btn-color-label').textContent = name;
-
-            // Update active swatch ring
-            document.querySelectorAll('.color-swatch').forEach(swatch => {
-                swatch.classList.remove('active');
-            });
-            btnElement.classList.add('active');
-        }
-
-        // Countdown Timer
-        let timeLeft = 599; // 9 minutes 59 seconds
-        const countdownEl = document.getElementById('countdown');
-        setInterval(() => {
-            if (timeLeft > 0) {
-                timeLeft--;
-                const mins = String(Math.floor(timeLeft / 60)).padStart(2, '0');
-                const secs = String(timeLeft % 60).padStart(2, '0');
-                countdownEl.textContent = `${mins}:${secs}`;
-            }
-        }, 1000);
-
-        // Social Proof Toast Notifications
-        const toastEl = document.getElementById('live-toast');
-        const toastTitle = document.getElementById('toast-title');
-        const toastDesc = document.getElementById('toast-desc');
-
-        const recentWinners = [
-            { name: "Hannah R. from Dallas, TX", desc: "Just verified eligibility for a Rose Quartz cup!" },
-            { name: "Michael B. from Seattle, WA", desc: "Completed email & zip check 1 min ago!" },
-            { name: "Chloe W. from Miami, FL", desc: "Selected Cream Sand 40oz Quencher!" },
-            { name: "Brandon S. from Denver, CO", desc: "Just entered via Android US offer!" }
-        ];
-
-        let toastIndex = 0;
-        function showToast() {
-            const item = recentWinners[toastIndex];
-            toastTitle.textContent = item.name;
-            toastDesc.textContent = item.desc;
-
-            toastEl.classList.remove('translate-y-24', 'opacity-0');
+        function nextStep(step) {
+            document.getElementById('step-1').classList.add('step-hidden');
+            document.getElementById('step-2').classList.add('step-hidden');
+            document.getElementById('step-3').classList.add('step-hidden');
             
-            setTimeout(() => {
-                toastEl.classList.add('translate-y-24', 'opacity-0');
-            }, 4000);
+            document.getElementById('step-' + step).classList.remove('step-hidden');
 
-            toastIndex = (toastIndex + 1) % recentWinners.length;
+            // Update progress bar
+            const progress = step === 2 ? '66%' : '100%';
+            document.getElementById('progress-bar').style.width = progress;
         }
 
-        // Trigger first toast after 3.5 seconds, then every 11 seconds
-        setTimeout(() => {
-            showToast();
-            setInterval(showToast, 11000);
-        }, 3500);
+        function handleSubmit(event) {
+            event.preventDefault();
+            // Redirect to the offer URL
+            window.location.href = TRACKING_URL;
+        }
     </script>
 </body>
 </html>
